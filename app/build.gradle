@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'pl.autoai.launcher'; compileSdk 35
+ defaultConfig { applicationId 'pl.autoai.launcher'; minSdk 23; targetSdk 32; versionCode 1; versionName '0.1' }
+}
